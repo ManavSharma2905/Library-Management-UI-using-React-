@@ -1,0 +1,50 @@
+.container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.input {
+  padding: 8px;
+  margin: 5px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+.add-section {
+  margin: 10px 0;
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  padding: 6px 12px;
+  border: 1px solid #777;
+  border-radius: 4px;
+  cursor: pointer;
+  background: #f5f5f5;
+}
+
+button:hover {
+  background: #ddd;
+}
+
+.book-list {
+  margin-top: 15px;
+}
+
+.book-item {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+}
